@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ru'aun — Wikipedia</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #f8f9fa;
+      color: #202122;
+      font: 16px/1.6 Georgia, "Times New Roman", serif;
+    }
+
+    .page {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 24px;
+      background: white;
+      min-height: 100vh;
+      border-left: 1px solid #a7d7f9;
+      border-right: 1px solid #a7d7f9;
+    }
+
+    header {
+      border-bottom: 1px solid #a2a9b1;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+    }
+
+    .site-name {
+      font-size: 1rem;
+      color: #54595d;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      font-family: Arial, sans-serif;
+      font-weight: normal;
+    }
+
+    h1 {
+      border-bottom: 1px solid #a2a9b1;
+      font-size: 2rem;
+    }
+
+    h2 {
+      border-bottom: 1px solid #a2a9b1;
+      margin-top: 2em;
+    }
+
+    a { color: #0645ad; }
+    a:visited { color: #0b0080; }
+
+    .notice {
+      border: 1px solid #a2a9b1;
+      background: #f8f9fa;
+      padding: 10px 14px;
+      margin: 18px 0;
+      font-size: 0.92rem;
+    }
+
+    .infobox {
+      float: right;
+      width: 260px;
+      margin: 0 0 18px 24px;
+      padding: 12px;
+      background: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      font: 0.9rem/1.5 Arial, sans-serif;
+    }
+
+    .infobox h2 {
+      margin: 0 0 10px;
+      border: 0;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .infobox img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .toc {
+      display: table;
+      padding: 10px 24px;
+      background: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+    }
+
+    .toc ol { margin-bottom: 0; }
+
+    footer {
+      clear: both;
+      margin-top: 48px;
+      border-top: 1px solid #a2a9b1;
+      padding-top: 12px;
+      color: #54595d;
+      font: 0.85rem Arial, sans-serif;
+    }
+
+    @media (max-width: 650px) {
+      .page { padding: 16px; }
+      .infobox { float: none; width: auto; margin: 16px 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header>
+      <div class="site-name">Wikipedia · The public encyclopedia</div>
+      <nav>
+        <a href="../index.html">Main page</a> |
+        <a href="index.html">Browse</a>
+      </nav>
+    </header>
+
+<main>
+  <h1>Ru'aun</h1>
+
+  <div class="notice">
+    This article is about the country. For other uses, see <a href="historical-kingdom.html">Ru'aun (disambiguation)</a>.
+  </div>
+
+  <aside class="infobox">
+    <h2>People's Commonwealth of Ru'aun</h2>
+
+    <!-- Optional image or map:
+    <img src="../images/nation-map.jpg" alt="Map of Nation Name">
+    -->
+
+    <p><strong>Capital:</strong> Falconclaw </p>
+    <p><strong>Government:</strong> Bicameral Semi-Presidental Federation</p>
+    <p><strong>Head of state:</strong> Preisdent Aaron Lycan</p>
+    <p><strong>Population:</strong> Approximate number</p>
+    <p><strong>Languages:</strong> Ruaunese, Tokjun, Freiberg Tuganan, Celestian</p>
+    <p><strong>Currency:</strong> Commonwealth Stelo</p>
+    <p><strong>Established:</strong> Year or historical event</p>
+  </aside>
+
+  <p>
+    Ru'aun, officially the People's Commonwealth of Ru'aun, is a country in Central Gaia, just north of Icarica. With a population of 1.6 billion people, it is the second-most populous nation in Gaia, trailing the Empire of Tu'la by 100 million. Ru'aun is a federal parliamentary socialist republic comprising 15 states and one federal district (the Federal District of Falconclaw). Ru'aun borders the Tugan Strait to the South and has a maritime border with Tugana. In the East, Ru'aun borders the Seijo (聖徐) Sea and the South Ru'aun Sea. In the West, Ru'aun and the City of Falconclaw border the Sea of Talvarra. In the North, Ru'aun borders the the Kingdom of Ce'leste through the Starfall Mountains. Ru'aun is a mega-diverse country, with the world's third-largest land area of over 3 million square kilometres, just behind the United Federation of Tugana and its colonies.
+  </p>
+
+   <div class="toc">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#etymology">Etymology</a></li>
+      <li>
+  <a href="#history">History</a>
+  <ol>
+    <li><a href="#distant-past">The Distant Past</a></li>
+    <li><a href="#irene-era">Irene Era</a></li>
+    <li><a href="#shattered-glass">Era of Shattered Glass</a></li>
+    <li><a href="#sunrise-veil">Era of the Sunrise and Veil</a></li>
+    <li><a href="#royalist-era">Royalist Era</a></li>
+    <li><a href="#old-republic-era">Old Republic Era</a></li>
+    <li><a href="#new-republic-era">New Republic Era</a></li>
+    <li><a href="#united-gaia-era">United Gaia Era</a></li>
+  </ol>
+</li>
+      <li><a href="#geography">Geography</a></li>
+      <li>
+        <a href="#demographics">Demographics</a>
+        <ol>
+          <li><a href="#population">Population</a></li>
+          <li><a href="#languages">Languages</a></li>
+          <li><a href="#major-cities">Major cities</a></li>
+        </ol>
+      </li>
+      <li>
+        <a href="#government">Government</a>
+        <ol>
+          <li><a href="#politics">Politics</a></li>
+          <li><a href="#foreign-relations">Foreign relations</a></li>
+          <li><a href="#military">Military</a></li>
+        </ol>
+      </li>
+      <li><a href="#economy">Economy</a></li>
+      <li><a href="#culture">Culture</a></li>
+      <li><a href="#infrastructure">Infrastructure</a></li>
+      <li><a href="#references">References</a></li>
+    </ol>
+  </div>
+
+  <h2 id="etymology">Etymology</h2>
+  <p>The name Ru'aun originated in the Nuna language, which has been considered extinct since roughly 650 AH. In Nuna, the name appeared as Rueaunu, which is compound of Rue (meaning "Remember" or "Memory") and Aun (meaning "Homeland" or "Origin," though some scholars argue Aun carried the additional meaning of "Life"). The suffix -u broadly denoted collective ownership, functioning similarly to Ruaunese "ours," as seen in the parallel reconstruction Rueu, meaning a shared or collective memory. The Nuna language itself was originally named Rueaunu'na, meaning broadly "the remembered tongue of the homeland's people," which contracted over time through Ruenu'na and Renuna before arriving at the modern scholarly shorthand Nuna. </p>
+  <p>From Rueaunu, two distinct transmission paths emerged. In Phoenix Drop Old Ruaunese, the word entered as Ru'aunu, becoming Ru'auni in Middle Ruaunese and eventually Ru'aun in the modern form. In Falconclaw Ruaunese, the full form Rueaunu was initially preserved before converging toward Ruaune, in which the terminal -u shifted to -e. This -e later underwent a vowel shift to -a, producing Ruauna—the form adopted by the Principality of Ruauna upon its founding in 1776.</p>
+  <p>Linguistic reforms during the Old Republic era unified the two forms under Ru'aun as the standard. The apostrophe is retained in the modern spelling for two purposes: to mark the morphemic boundary between the Nuna roots Rue and Aun, and to reflect the historical elision of the connecting vowel that occurred during the word's transmission into Phoenix Drop Ruaunese. Notably, the apostrophe convention in Ru'aun mirrors that found in Nuna, where the mark similarly indicated a morphemic boundary. This suggests the orthographic feature survived the language's extinction through the very word that preserves its memory.</p>
+
+<h2 id="history">History</h2>
+
+<h3 id="distant-past">The Distant Past</h3>
+<p>Ru'aun was the first continent to develop agriculture and the concept of civilisation, with the Phoenix Valley civilisation being the second to form, just after the Tulaan River civilisation and right before the Tugan Plains society. Despite this perceived earliness, Ru'aun struggled to modernise, though Meteli remained one of the oldest towns in recorded history. The Bronze Age was one of stagnation relative to the world for Ru'aun. Specifically, it took until 1500 BH for Ru'aun to achieve this stage of progress, though after that, technology would slowly accelerate. By the year 500 BH, Ru'aun entered the Iron Age at full speed, adopting the technology most rapidly. By the year 1 BH, Ru'aun could be considered at the forefront of the Iron Age, though one in great danger.</p>
+
+<h3 id="irene-era">Irene Era (1 A.H. - 800s A.H.)</h3>
+<p>Irene the Matron is considered a mythical figure in Ruaunese history, but she is nonetheless confirmed by archaeological and literary evidence. Born on the 24th of December, 0 B.H., in Phoenix Drop, she grew up with a modest family at the time. When she turned 21, she discovered an ability to harness vast swathes of magic. Over time, it turned out not to be just harnessing magic, but directly controlling its fabric. At 24, she formed the Divine Warriors, and at 27, helped form the early Tripartite Pact between Falconclaw, Phoenix Drop, and Nahakra.</p>
+<p>Ru'aun was placed directly at the forefront of a major war between the rival Tugan and Tyrian Empires. The Tugans were in the Twilight Desert, and the Tyrians poured north from Ce'leste. The First Battle of Bright Port was a three-way fight between the Tripartite defenders, the Tugans, and the Tyrians. The battle ended as a draw, with both invading armies exhausting their resources and retreating to friendly territory. By 40 A.H., the Tugans were pushed back to Freetown and the Tyrians to Ce'leste, as Ru'aun remained free from foreign imperialists. In the same year, on the 25th of December, Irene ascended to the heavens above atop Point Irene, which was once the tallest peak in Ru'aun.</p>
+<p>For another 660 years, Ru'aun continued to progress through history, as tide mills advanced food production and silk production rose on the western coast of the continent. The Western Guild rose to prominence from 400 A.H. to 696 A.H., as it harnessed early inventions to secure their sovereignty. Phoenix Drop entered a state of decline in these years, as it and Meteli scaled back into much smaller cities. However, with the sack of Falconclaw by a coalition of unnamed raiders and bandits, the fall of the Guild was inevitable and its fate sealed, though the Church of Irene was spared via a relocation effort in the early 600s to Phoenix Drop. At the same time, Meteli was sacked by Tyrian raiders, as it was largely destroyed, though with many survivors remaining.</p>
+<p>In the year 701, Irene's daughter, Afmau, descended to the world in Phoenix Drop. She was adopted by the Legasi family, though it is unknown who specifically. Afmau, upon turning 21, was also thrust into the position of lord of Phoenix Drop after the assassination of its previous lord. With such a position of power, Afmau spearheaded the reformation of the Tripartite Pact, though with Scaleswind after the sack of Falconclaw. During the years of the Tripartite Pact, Falconclaw and Meteli began a process of reconstruction.</p>
+<p>The Second Battle of Bright Port occurred as another three-way battle between a resurgent North Tugan Empire and the rebel Celestian Empire, both of which were successors to their empires of old. For the first time, the Tripartite Pact was largely victorious, with both the Celestians and Tugans forced to retreat to their mainlands. Thus, Ru'aun remained independent, though once again battered from being the battleground of empires.</p>
+<p>Though the Church of Irene notes a holy war, what is certain is that Afmau ascended as well on Point Irene. Moments later, the mountain collapsed, as Irene's Caldera was formed. The aftermath of both Irene and Afmau left Ru'aun united in her name, but this unity was certainly unsustainable. With Irene and her daughter gone, the Tripartite Pact slowly crumbled, as it was dissolved around the end of the 700s.</p>
+
+<h3 id="shattered-glass">Era of Stattered Glass (800s A.H. - 1407 A.H.)</h3>
+<p>With the fall of the Tripartite Pact and the rebirth of Falconclaw, Ru'aun fell into what could be dubbed a warring states period for roughly six hundred years. There were numerous attempts to rebuild the nation, though most ended in failure.
+</p>
+<p>In the 11th century, the Kingdom of Falconclaw was established, and the Phoenix Republic was formed as well. These two states vied for influence over the continent, as both consolidated major metropolises. The Phoenix Republic forged ties with the Kingdom of Tokju, as the two formed a major trading bloc which catered to the vast Calveran market and allied with the Soltau Merchant Guild. In contrast, the Kingdom of Falconclaw warmed ties with Ce'leste and the State of Tu'la in the West, capitalising on its own powerful military to defend ports and trade routes on the coast.
+</p>
+<p>By the 13th century, a paleo-Cold War emerged as the Celestian-backed Kingdom of Falconclaw overthrew the Duke of Everdusk to declare the Twilight State in the South. As a result, the Phoenix Republic had the Duke of Scaleswind assassinated, with the Scaleswind Free State directly rivalling the Twilight State. This led to widespread fear among the non-aligned states of Ru'aun, leading many of them to pledge allegiance to either major alliance.
+</p>
+<p>In 1396, a conflict broke out between the Scaleswind Free State and the Twilight State. This was the largest proxy war on record between the two alliances, and the Phoenix Republic came out victorious after an eleven-year war. As such, the decisive defeat of the Kingdom of Falconclaw led to the abdication of their king and of the House of Lehasi -- an older branch of the Legacy dynasty. Falconclaw returned to Legacy rule, as the "paleo-Cold War" came to a close.
+</p>
+
+<h3 id="sunrise-veil">Era of Sunrise and Veil (1408 A.H. - 1895 A.H.)</h3>
+<p>With the fall of the House of Lehasi, Falconclaw and the Phoenix Republic warmed ties, as the two formed an economic alliance. This led to the alienation of Ce'leste, who believed that Ru'aun were planning to take revenge for their long-past actions. Thus, the two kingdoms came to rely upon each other for trade and goods. Many city-states abandoned their allegiances, and even Scaleswind stepped back and became a smaller tertiary power. During this time, Ru'aun appeared more primitive to the Icaric powers to the south, which may have encouraged probes.
+</p>
+<p>In 1591, a Tuganan expedition into the southern Ruaunese coast led to the ruins of Port Freetown being built over, as New Freiberg was established. At the time, the region was inhabited by more primitive tribes who rejected modernisation in favour of tradition. However, this led the Tuganan settlers to view Ru'aun as an underdeveloped backwater. Nevertheless, Neu Freiberg led to a mass migration of hopeful Tuganans seeking a better life amid constant Icaric warring.
+</p>
+<p>1594 was a year of turmoil. The departure of Franz von Kalthoff left Sven Kolbern as the sole leader of the Tuganan colonial organisation. As a warmonger, he saw the local tribes as proof that Ru'aun as a whole was a tribal backwater. Thus, the First Tuganan-Ruaunese War broke out. A blitz offensive to Caltican left the Tuganan colonial army in control of the southern crossroads of the continent. In times of desperation, the Tripartite Pact was revived, with Falconclaw, the Phoenix Republic, and Tokju allying to beat back the Tuganan invaders. By January 1595, the Tuganan colonial militias were at the gates of Falconclaw. By June, they were beaten back to Caltican. They held the city for nine months, but were eventually pushed back to the coast. By February of 1596, Neu Freiberg was sacked by coalition forces, with 90% of the population fleeing to the Icaric mainland. The remaining 10% of the town was taken as prisoners of war, though they would eventually return to the city to rebuild alongside Everdusk charities.
+</p>
+<p>After the chaos of the relatively short Neu Freiberg affair, Ru'aun sought to stand united against foreign threats. To start, Neu Freiberg was established as a condominium between Falconclaw and the Phoenix Republic. However, it became a hub for migrants seeking a better life in the city-states, free of the Icaric warring states. At the same time, the Tripartite Pact—originally intended as a short, pragmatic alliance—became a long-lasting coalition between the three major powers on the Ruaunese continent. Trade flourished during this time, as the alliance was able to deter Celestian aggression.
+</p>
+<p>By the early 1700s, King Leon von Legacy of Ce'leste became an ally of Ru'aun and the Tripartite Pact. Ties with Falconclaw were especially strong, as the Royal Exchange Company and the Falconclaw Merchant Guild were both able to extract immense wealth from the stagnant Talverran continent. This led to Falconclaw quietly surpassing the Phoenix Republic in resources and wealth, as the balance of power shifted eastward. However, with the disappearance of Leon von Legacy and the collapse of the majority of the House of Legacy, this led to many northern merchants relocating to the now-thriving port city of Falconclaw.
+</p>
+<p>In 1776, a summit was held between leaders of the Kingdom of Falconclaw and the Phoenix Republic, noting that both sides had much to gain from ending their historic rivalry and forging an alternative Northern Corridor for Ruaunese society rather than the southern-centric development which marked previous historic weakness. Thus, the Principality of Ruauna was formed on 4 July 1776, with an early constitution laying the Falconclaw branch of the House of Legacy as the royals of the Principality and with an elected council advising the monarchy.
+</p>
+<p>By the 1830s, Ru'aun was once again stagnating, as its exports to Ausolia were increasingly negated by Tuganan goods, as merchants increasingly shifted to catering for the Calveran market as a thousand years prior. In hopes of reversing this stagnation, the young King Xavi II pressed for Scaleswind to join the Principality and for the Principality to pursue a colonial policy in the vast Gal'ruk region. As a result, Nouvelle Gaule and Deutscheslanden were established on Gal'ruk, with a mass deportation of Gallic and Deutschen people following suit. These actions drew heavy condemnation (and are still condemned), but the King refused to change policies. Scaleswind—who understood that the colonial project was a show of force—eventually joined the Principality, though they pressured the remaining independent states to remain free.
+</p>
+<p>In 1884, with the death of Xavi II after fifty years of rule, Ru'aun was quite a powerful nation, exporting vast amounts of resources to Calvera and Talverra. However, this came crashing down with the collapse of the Federation of Tu'la, as all trade with Talverra came to a halt with the battle for the seas. With instability on the rise, King William III was assassinated in 1889 after a mere five years of his reign. Queen Grace I was quickly coronated monarch at 24, as she was his only descendant. She committed to a bold plan for the recovery of the Principality, hosting over a dozen summits in Falconclaw between the leaders of each independent state in the Ruaunese west and south. By 1894, a new constitution was at last drafted, expanding the nation into a truly constitutional monarchy with an elected parliament and senate. However, its implementation was marked by two years of stalling from smaller warlords. However, they would be forced to step down with the decline of their states, as Queen Grace now had the mandate she needed to restore Ru'aun as a major power.
+</p>
+
+<h3 id="royalist-era">Royalist Era (1896 A.H. - 1963 A.H.)</h3>
+<p>Queen Grace I of Legacy was the first reigning monarch of a unified Ru'aun. Under her rule, the Imperial Federation of Ru'aun was established between all the major states of the continent, as the colonies of Nouvelle Gaule and Deutscheslanden became autonomous to compensate for the deportations by the Xavist reign. With that, Ru'aun stood to prosper, as it could leverage its unity to revitalise its economy.
+</p>
+<p>The first major action by the monarchy was to connect the nation by "belt, road, and sea." The Interregion and the Interrail were major projects launched by the Queen to connect the nation's regions. Specifically, they were greatly intertwined, as highways and railways were connected to minimise the land needed for projects at such large distances. Rail stations once built outside a city were now seen at the centre of development, as they became major logistical hubs. With the opportunity, major parks were built in urban areas, and the Inland Bramble was designated a government-protected zone.
+</p>
+<p>The ability to extract resources from Ru'aun without navigating hundreds of duchies and kingdoms proved immensely valuable, as productivity and industrial output surged at an unprecedented pace. With the slow decline of the Ausolian Empire in the early to mid-1900s, Ru'aun was seen as a lucrative market for investments, as the nation was the most stable and promising in a slowly declining geopolitical landscape. This created a feedback loop, where investment spurred progress, which brought profit and attracted investment, thus looping over and over again. Queen Grace would build many megaprojects during this time, including the New Imperial Palace, Phoenix Drop Grand Central Station, Falconclaw Metro, and more.
+</p>
+<p>In the late reign of Queen Grace, around 1932, a rebellion in the Galrukan colonies would erupt against the local governor, Lord Xavi V. The 40-Hour Minutemen would eventually capture Lutetia and Heidelberg, capturing Xavi IV in the former and holding him hostage in an apartment. As such, the Queen would fly out to the region to join the negotiating table, understanding that brutal oppression has rarely worked in history. The Treaty of Heidelberg would be signed, as “Terre France” and Deutscheslanden would be created as Protectorates of Ru’aun, thus granting them a form of independence.
+</p>
+<p>In 1941, Queen Grace I Legacy would pass away at 76 years of age in the Imperial Palace. Her funeral was attended by heads of state from around the world, as Gaia mourned the loss of a peacemaker and unifier. In her place, Queen Grace II ascended to power, ruling for 12 years until she passed away from cancer in 1953. Her short reign was a continuation of her mother’s legacy, yet uneventful and perhaps stagnant. King William IV faced the same fate as the last King William. In 1958, the King was assassinated in Everdusk, where his assassin cited the increasing economic stagnation while the monarchy retained its luxurious status.
+</p>
+<p>King Karl I of Legacy was the first half-Tuganan monarch of the nation, and as such faced heavy backlash. Republicanism reached a boiling point during his rule, with the 1959 Congress of Neo-Constitutionalists in Caltican establishing the Irenist Democratic Shield and the Ru’aun Liberal Party. In 1961, the official Ru’aun Conservative Party and Rising Sun Party joined the Congress of Neo-Constitutionalists, leaving only the Free Democratic Party and Ru’aun National Party in Parliament. Then, in March 1963, Republicans from across the spectrum would initiate the Silver Glass Riot in Falconclaw, named after the silver glass lining the New Imperial Palace Conservatory. With the revolution succeeding in overthrowing the monarchy, there was now a power vacuum in Ru’aun, and as such, the Congress of Neo-Constitutionalists would take the mantle.
+</p>
+
+<h3 id="old-republic-era">Modern era</h3>
+<p>Summarize major developments in the period leading up to the present.</p>
+
+<h3 id="new-republic-era">Contemporary period</h3>
+<p>Describe recent events and the nation’s current historical moment.</p>
+
+<h3 id="united-gaia-era">Contemporary period</h3>
+<p>Describe recent events and the nation’s current historical moment.</p>
+
+  <h2 id="geography">Geography</h2>
+  <p>Describe its location, regions, climate, and notable landscapes.</p>
+
+  <h2 id="demographics">Demographics</h2>
+
+  <h3 id="population">Population</h3>
+  <p>Describe the population, its distribution, and any relevant trends.</p>
+
+  <h3 id="languages">Languages</h3>
+  <p>List the languages spoken and explain their status or regional use.</p>
+
+  <h3 id="major-cities">Major cities</h3>
+  <p>Name major cities and briefly describe their importance.</p>
+
+  <h2 id="government">Government</h2>
+  <p>Give a brief overview of how the state is organized.</p>
+
+  <h3 id="politics">Politics</h3>
+  <p>Describe political institutions, parties, and important debates.</p>
+
+  <h3 id="foreign-relations">Foreign relations</h3>
+  <p>Describe important neighbors, alliances, and rivalries.</p>
+
+  <h3 id="military">Military</h3>
+  <p>Give a high-level overview of the military’s role and organization.</p>
+
+  <h2 id="economy">Economy</h2>
+  <p>Describe major industries, trade, resources, and livelihoods.</p>
+
+  <h2 id="culture">Culture</h2>
+  <p>Describe customs, arts, food, holidays, and regional traditions.</p>
+
+  <h2 id="infrastructure">Infrastructure</h2>
+  <p>Cover transportation, communications, energy, and public services.</p>
+
+  <h2 id="references">References</h2>
+  <ol>
+    <li><em>Official Gazette of Nation Name</em>, year 412.</li>
+    <li><a href="capital-city.html">Capital City</a>, an entry in this archive.</li>
+  </ol>
+</main>
+
+    <footer>
+      Last updated: 12 Frostwane, 482 · This page is part of the Veyran Archive.
+    </footer>
+  </div>
+</body>
+</html>
